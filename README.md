@@ -40,8 +40,8 @@ python infer.py --model ../runs/r34_ft2/model.pt --test --out ../submissions/ft2
   --p '{"P_MIN":180,"P_DELTA":45,"GHOST":10,"BRIDGE":64}' --filter ../runs/curve_filter_ft2.pkl --cut 0.3 --cache ../runs/test_cache_ft2
 ```
 
-Model checkpoints and both submission zips are attached to the release `models-v1`. Put each checkpoint back as
-`runs/<name>/model.pt`. The two learned filters this repo ships are `runs/curve_filter_ft*.pkl`.
+The two learned filters are in this repo, as `runs/curve_filter_ft*.pkl`. The model checkpoints are not attached here
+yet. They go back as `runs/<name>/model.pt`.
 
 Not included, under competition rule 4b (no publishing of competition data):
 - the competition data;
