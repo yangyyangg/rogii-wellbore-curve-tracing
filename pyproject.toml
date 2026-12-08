@@ -1,0 +1,32 @@
+[project]
+name = "rogii-2-wellbore-curve-tracing"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "imagecodecs>=2026.11.11",
+    "kaggle>=2.2.4",
+    "matplotlib>=3.11.2",
+    "numba>=0.68.1",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "segmentation-models-pytorch>=0.6.0",
+    "six>=1.17.0",
+    "tifffile>=2026.11.26",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "zarr>=3.4.2",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

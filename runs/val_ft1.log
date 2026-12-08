@@ -1,0 +1,27 @@
+  predicted 20/60  105s
+  predicted 40/60  202s
+  predicted 60/60  325s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\abhig\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\infer.py", line 63, in post
+    path, prob_path, thr, tau, emb_w, over, filt, cut = args
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 8, got 6)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\infer.py", line 107, in <module>
+    if (k + 1) % 20 == 0:
+    ^^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\infer.py", line 91, in main
+    if a.val:
+    
+  File "C:\Users\abhig\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\multiprocessing\pool.py", line 774, in get
+    raise self._value
+ValueError: not enough values to unpack (expected 8, got 6)

@@ -1,0 +1,16 @@
+odd-format wells 528 repeated x3
+train wells 6554 ({'b01': 614, 'b02': 574, 'b03': 590, 'b04': 608, 'b05': 602, 'b06': 586, 'b07': 578, 'b08': 601, 'b09': 582, 'b10': 603, 'b11': 616}), val wells 415
+init from ../runs/r34_e8b/model.pt
+step 500/6000  train seg 0.5512 emb 0.8232 | val seg 0.6274 emb 0.9224 | 429s
+step 1000/6000  train seg 0.5377 emb 0.7113 | val seg 0.5424 emb 0.8773 | 820s
+step 1500/6000  train seg 0.5202 emb 0.7490 | val seg 0.5385 emb 0.8805 | 1209s
+step 2000/6000  train seg 0.5084 emb 0.6315 | val seg 0.5573 emb 0.8339 | 1600s
+step 2500/6000  train seg 0.4953 emb 0.6243 | val seg 0.5265 emb 0.8049 | 1992s
+step 3000/6000  train seg 0.5182 emb 0.6112 | val seg 0.5335 emb 0.8106 | 2381s
+step 3500/6000  train seg 0.5061 emb 0.6494 | val seg 0.5186 emb 0.7860 | 2776s
+step 4000/6000  train seg 0.4962 emb 0.6399 | val seg 0.5211 emb 0.7783 | 3164s
+step 4500/6000  train seg 0.5257 emb 0.6135 | val seg 0.5232 emb 0.7756 | 3572s
+step 5000/6000  train seg 0.4995 emb 0.5185 | val seg 0.5155 emb 0.7796 | 3982s
+step 5500/6000  train seg 0.4945 emb 0.6370 | val seg 0.5143 emb 0.7685 | 4389s
+step 6000/6000  train seg 0.5177 emb 0.5788 | val seg 0.5144 emb 0.7750 | 4797s
+train_loop done Tue Dec  1 18:48:05 IST 2026

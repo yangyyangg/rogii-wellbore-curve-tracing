@@ -1,0 +1,5 @@
+        b16g10: 0.4749 | pairs 2.24 missed 2.02 spurious 3.01 (290s)
+        b32g10: 0.4886 | pairs 2.22 missed 2.04 spurious 2.81 (273s)
+    b16g10p200: 0.4474 | pairs 2.49 missed 1.76 spurious 4.95 (295s)
+    b16g10w300: 0.4558 | pairs 2.15 missed 2.11 spurious 4.04 (235s)
+        b16g20: 0.4710 | pairs 2.23 missed 2.03 spurious 3.05 (270s)

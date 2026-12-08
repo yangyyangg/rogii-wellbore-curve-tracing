@@ -1,0 +1,28 @@
+train wells 5498 ({'b01': 500, 'b02': 500, 'b03': 500, 'b04': 500, 'b05': 500, 'b06': 500, 'b07': 500, 'b08': 499, 'b09': 500, 'b10': 499, 'b11': 500}), val wells 415
+C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\train.py:152: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  torch.nn.utils.clip_grad_norm_(net.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step()
+step 500/12000  train seg 1.2621 emb 1.8840 | val seg 0.8539 emb 1.2456 | 494s
+step 1000/12000  train seg 0.7597 emb 1.1409 | val seg 0.8258 emb 1.0217 | 935s
+step 1500/12000  train seg 0.6711 emb 0.9687 | val seg 0.7380 emb 1.1663 | 1362s
+step 2000/12000  train seg 0.6574 emb 0.9836 | val seg 0.7203 emb 0.8820 | 1786s
+step 2500/12000  train seg 0.6364 emb 0.8236 | val seg 1.1543 emb 0.9121 | 2209s
+step 3000/12000  train seg 0.6241 emb 0.8451 | val seg 0.7411 emb 0.8245 | 2634s
+step 3500/12000  train seg 0.6569 emb 0.7911 | val seg 0.7096 emb 0.7249 | 3070s
+step 4000/12000  train seg 0.6367 emb 0.6978 | val seg 0.6943 emb 0.6954 | 3494s
+step 4500/12000  train seg 0.6155 emb 0.7156 | val seg 0.7204 emb 0.6569 | 3920s
+step 5000/12000  train seg 0.5709 emb 0.7201 | val seg 0.7157 emb 0.6864 | 4366s
+step 5500/12000  train seg 0.5540 emb 0.7246 | val seg 0.7115 emb 0.8926 | 4798s
+step 6000/12000  train seg 0.6072 emb 0.7253 | val seg 0.7208 emb 0.6666 | 5222s
+step 6500/12000  train seg 0.5751 emb 0.6703 | val seg 0.6736 emb 0.5943 | 5647s
+step 7000/12000  train seg 0.5661 emb 0.6824 | val seg 0.7043 emb 0.6389 | 6070s
+step 7500/12000  train seg 0.5595 emb 0.7034 | val seg 0.6745 emb 0.6318 | 6495s
+step 8000/12000  train seg 0.5086 emb 0.6103 | val seg 0.7259 emb 0.6650 | 6918s
+step 8500/12000  train seg 0.5522 emb 0.6124 | val seg 0.6883 emb 0.6264 | 7366s
+step 9000/12000  train seg 0.5534 emb 0.5790 | val seg 0.6640 emb 0.5999 | 7812s
+step 9500/12000  train seg 0.5644 emb 0.6209 | val seg 0.6793 emb 0.6113 | 8247s
+step 10000/12000  train seg 0.5115 emb 0.5558 | val seg 0.6817 emb 0.5894 | 8674s
+step 10500/12000  train seg 0.5439 emb 0.6155 | val seg 0.6683 emb 0.5280 | 9098s
+step 11000/12000  train seg 0.4973 emb 0.5831 | val seg 0.6774 emb 0.5349 | 9528s
+step 11500/12000  train seg 0.5320 emb 0.6625 | val seg 0.6742 emb 0.5528 | 9954s
+step 12000/12000  train seg 0.5230 emb 0.6269 | val seg 0.6790 emb 0.5335 | 10384s
+train_loop done Sun Nov 29 21:22:04 IST 2026

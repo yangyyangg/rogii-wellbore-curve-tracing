@@ -1,0 +1,65 @@
+extract start Sun Nov 29 17:38:32 IST 2026
+500 extracted
+1000 extracted
+1500 extracted
+2000 extracted
+2500 extracted
+3000 extracted
+3500 extracted
+4000 extracted
+4500 extracted
+5000 extracted
+5500 extracted
+6000 extracted
+6500 extracted
+7000 extracted
+7500 extracted
+8000 extracted
+8500 extracted
+9000 extracted
+9500 extracted
+10000 extracted
+10500 extracted
+11000 extracted
+11500 extracted
+extracted 11703, already present 136
+extract done Sun Nov 29 17:54:20 IST 2026
+train wells 5498 ({'b01': 500, 'b02': 500, 'b03': 500, 'b04': 500, 'b05': 500, 'b06': 500, 'b07': 500, 'b08': 499, 'b09': 500, 'b10': 499, 'b11': 500}), val wells 415
+C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\train.py:146: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  torch.nn.utils.clip_grad_norm_(net.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step()
+step 500/12000  train seg 1.2642 emb 1.7306 | val seg 0.7677 emb 0.9352 | 462s
+step 1000/12000  train seg 0.7353 emb 1.0226 | val seg 0.6912 emb 0.9284 | 889s
+step 1500/12000  train seg 0.7220 emb 1.0307 | val seg 0.6804 emb 0.8102 | 1493s
+Traceback (most recent call last):
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\train.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\src\train.py", line 145, in main
+    opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.unscale_(opt)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\.venv\Lib\site-packages\torch\_tensor.py", line 631, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\.venv\Lib\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\abhig\Desktop\Kaggle\rogii-2-wellbore-curve-tracing\.venv\Lib\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED
+train exit 1 Sun Nov 29 18:25:35 IST 2026

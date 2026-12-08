@@ -1,0 +1,18 @@
+# competition data (not ours to publish) and the local env (recreate with `uv sync`)
+data/
+.venv/
+__pycache__/
+
+# per-well prediction caches (~40 GB; regenerate with src/infer.py --save_prob / --cache)
+runs/val_prob/
+runs/val_prob_ft1/
+runs/val_prob_ft2/
+runs/early_prob/
+runs/test_cache_ft1/
+runs/test_cache_ft2/
+runs/tmp_prob/
+
+# large binaries: attached to the GitHub release `models-v1` instead
+*.pt
+runs/cf_*.pkl
+submissions/*.zip

@@ -1,0 +1,6 @@
+       embw150: 0.3538 | pairs 2.33 missed 1.93 spurious 7.16 (373s)
+       embw600: 0.2924 | pairs 1.92 missed 2.33 spurious 11.06 (249s)
+          tau3: 0.3419 | pairs 2.21 missed 2.05 spurious 8.04 (285s)
+          p220: 0.3505 | pairs 2.05 missed 2.21 spurious 5.96 (242s)
+        thr160: 0.3114 | pairs 2.25 missed 2.01 spurious 10.12 (242s)
+        nogate: 0.3468 | pairs 2.25 missed 2.01 spurious 7.66 (266s)
